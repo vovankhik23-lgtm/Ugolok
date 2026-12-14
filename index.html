@@ -1,31 +1,52 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Уголок — О кафе</title>
-  <link rel="stylesheet" href="css/style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уголок · Завтрак — Главная</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="page">
-    <header class="site-header">
-      <a class="logo" href="index.html">УГОЛОК <span>· …</span></a>
-      <nav class="site-nav" aria-label="Разделы сайта">
-        <a href="index.html" aria-current="page">О кафе</a>
-        <a href="menu.html">Меню</a>
-        <!-- команда из 3: <a href="staff.html">Бариста</a> -->
-      </nav>
-    </header>
+    <div class="page">
+        <header class="site-header">
+            <div class="container header-content">
+                <div class="logo">УГОЛОК · Завтрак</div>
+                <nav>
+                    <a href="index.html" class="active">О кафе</a>
+                    <a href="menu.html">Меню</a>
+                    <a href="staff.html">Бариста</a>
+                </nav>
+            </div>
+        </header>
 
-    <main class="site-main">
-      <h1>О кафе</h1>
-      <p><!-- TODO A: текст про нашу линейку --></p>
-    </main>
+        <main class="container">
+            <section class="hero">
+                <h1>Доброе утро в «Уголке»</h1>
+                <p class="lead">Мы варим кофе, пока город просыпается. Идеальное место для старта дня между парами.</p>
+                
+                <div class="features">
+                    <div class="feature-item">
+                        <h3>Свежая выпечка</h3>
+                        <p>Круассаны и маффины прямо из печи с 8:00 утра.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Зерно спешелти</h3>
+                        <p>Работаем только на свежеобжаренной арабике.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Уют и Wi-Fi</h3>
+                        <p>Быстрый интернет и розетки у каждого стола.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
 
-    <footer class="site-footer">
-      <p>© 2026 · Студкафе «Уголок»</p>
-      <p>Учебный сайт · ОП.04</p>
-    </footer>
-  </div>
+        <footer class="site-footer">
+            <div class="container footer-content">
+                <span>© 2026 · Студкафе «Уголок»</span>
+                <span>Страница роли A · feature/a-home</span>
+            </div>
+        </footer>
+    </div>
 </body>
 </html>
