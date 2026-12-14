@@ -1,36 +1,68 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Уголок — Бариста</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/staff.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бариста — Уголок</title>
+    <!-- Подключение общего стиля (если есть) и специфичного для staff -->
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="stylesheet" href="css/staff.css">
 </head>
 <body>
-  <div class="page">
+
+    <!-- Шапка (Header) -->
     <header class="site-header">
-      <a class="logo" href="index.html">УГОЛОК <span>· …</span></a>
-      <nav class="site-nav" aria-label="Разделы сайта">
-        <a href="index.html">О кафе</a>
-        <a href="menu.html">Меню</a>
-        <a href="staff.html" aria-current="page">Бариста</a>
-      </nav>
+        <div class="container header-content">
+            <div class="logo">УГОЛОК · Завтрак</div>
+            <nav class="main-nav">
+                <a href="index.html">О кафе</a>
+                <a href="menu.html">Меню</a>
+                <a href="staff.html" class="active">Бариста</a>
+            </nav>
+        </div>
     </header>
 
-    <main class="site-main">
-      <h1>Бариста</h1>
-      <ul class="staff">
-        <li class="barista"><!-- TODO C: смена 1 --></li>
-        <li class="barista"><!-- TODO C: смена 2 --></li>
-        <li class="barista"><!-- TODO C: смена 3 --></li>
-      </ul>
+    <!-- Основной контент -->
+    <main class="container">
+        <section class="staff-section">
+            <h1>Смена бариста</h1>
+            <p class="subtitle">Кто варит кофе и следит за витриной (учебные контакты).</p>
+
+            <!-- Контейнер для карточек (Flex) -->
+            <div class="barista-grid">
+                
+                <!-- Карточка 1 -->
+                <article class="barista">
+                    <div class="shift">УТРО · ПН–СР</div>
+                    <h2 class="name">Лера Смирнова</h2>
+                    <p class="duty">Бариста · капучино и латте</p>
+                </article>
+
+                <!-- Карточка 2 -->
+                <article class="barista">
+                    <div class="shift">ДЕНЬ · ВТ–ЧТ</div>
+                    <h2 class="name">Игорь Пак</h2>
+                    <p class="duty">Витрина · выпечка и каши</p>
+                </article>
+
+                <!-- Карточка 3 -->
+                <article class="barista">
+                    <div class="shift">ВЕЧЕР · ПТ</div>
+                    <h2 class="name">Соня Ю</h2>
+                    <p class="duty">Касса · заказы навынос</p>
+                </article>
+
+            </div>
+        </section>
     </main>
 
+    <!-- Подвал (Footer) -->
     <footer class="site-footer">
-      <p>© 2026 · Студкафе «Уголок»</p>
-      <p>Учебный сайт · ОП.04</p>
+        <div class="container footer-content">
+            <span>© 2026 · Студкафе «Уголок»</span>
+            <span>Страница роли C · feature/c-staff</span>
+        </div>
     </footer>
-  </div>
+
 </body>
 </html>
