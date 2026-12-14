@@ -1,40 +1,64 @@
-    <main class="container">
-        <section class="menu-section">
-            <h1>Наше Меню</h1>
-            <p class="subtitle">Зарядись энергией на весь день</p>
-
-            <div class="menu-grid">
-                <!-- Блюдо 1 -->
-                <article class="menu-card">
-                    <div class="tag hot">Горячее</div>
-                    <h2 class="dish-name">Сырники со сметаной</h2>
-                    <p class="dish-desc">Пышные творожные сырники с ванилью, подаются со свежей сметаной.</p>
-                    <div class="price">320 ₽</div>
-                </article>
-
-                <!-- Блюдо 2 -->
-                <article class="menu-card">
-                    <div class="tag snack">Снэк</div>
-                    <h2 class="dish-name">Тост с авокадо</h2>
-                    <p class="dish-desc">Хрустящий багет, пюре из авокадо, яйцо пашот и микрозелень.</p>
-                    <div class="price">280 ₽</div>
-                </article>
-
-                <!-- Блюдо 3 -->
-                <article class="menu-card">
-                    <div class="tag drink">Напиток</div>
-                    <h2 class="dish-name">Какао «Утро»</h2>
-                    <p class="dish-desc">Густой горячий шоколад на молоке с маршмеллоу.</p>
-                    <div class="price">210 ₽</div>
-                </article>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню — Уголок</title>
+    <link rel="stylesheet" href="css/style.css"> <!-- Базовые стили -->
+    <link rel="stylesheet" href="css/menu.css">   <!-- Стили меню -->
+</head>
+<body>
+    <div class="page">
+        <header class="site-header">
+            <div class="container header-content">
+                <div class="logo">УГОЛОК · Завтрак</div>
+                <nav>
+                    <a href="index.html">О кафе</a>
+                    <a href="menu.html" class="active">Меню</a>
+                    <a href="staff.html">Бариста</a>
+                </nav>
             </div>
-        </section>
-    </main>
+        </header>
 
-    <footer class="site-footer">
-        <div class="container footer-content">
-            <span>© 2026 · Студкафе «Уголок»</span>
-            <span>Страница роли B · feature/b-menu</span>
-        </div>
-    </footer>
-</div>
+        <main class="container">
+            <section class="menu-section">
+                <h1>Наше Меню</h1>
+                <p class="subtitle">Зарядись энергией на весь день</p>
+
+                <div class="menu-grid">
+                    <!-- Блюдо 1 -->
+                    <article class="menu-card">
+                        <div class="tag hot">Горячее</div>
+                        <h2 class="dish-name">Сырники со сметаной</h2>
+                        <p class="dish-desc">Пышные творожные сырники с ванилью, подаются со свежей сметаной.</p>
+                        <div class="price">320 ₽</div>
+                    </article>
+
+                    <!-- Блюдо 2 -->
+                    <article class="menu-card">
+                        <div class="tag snack">Снэк</div>
+                        <h2 class="dish-name">Тост с авокадо</h2>
+                        <p class="dish-desc">Хрустящий багет, пюре из авокадо, яйцо пашот и микрозелень.</p>
+                        <div class="price">280 ₽</div>
+                    </article>
+
+                    <!-- Блюдо 3 -->
+                    <article class="menu-card">
+                        <div class="tag drink">Напиток</div>
+                        <h2 class="dish-name">Какао «Утро»</h2>
+                        <p class="dish-desc">Густой горячий шоколад на молоке с маршмеллоу.</p>
+                        <div class="price">210 ₽</div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-content">
+                <span>© 2026 · Студкафе «Уголок»</span>
+                <span>Страница роли B · feature/b-menu</span>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
