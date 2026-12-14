@@ -1,0 +1,84 @@
+/* css/staff.css */
+
+/* Основные настройки секции */
+.staff-section {
+    padding: 40px 0;
+    min-height: 60vh; /* Чтобы футер был прижат к низу, если контента мало */
+}
+
+.staff-section h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+.subtitle {
+    color: #555;
+    margin-bottom: 40px;
+    font-size: 1rem;
+}
+
+/* Сетка карточек (Flexbox) */
+.barista-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center; /* Центрируем карточки */
+    flex-wrap: wrap; /* Перенос на мобильных */
+}
+
+/* Стиль самой карточки */
+.barista {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 30px 20px;
+    width: 280px; /* Фиксированная ширина или flex-basis */
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    transition: transform 0.2s ease;
+}
+
+.barista:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Акцентный элемент (Смена) - Зеленый цвет как на скриншоте */
+.barista .shift {
+    color: #2e7d32; /* Акцентный зеленый */
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+/* Имя бариста */
+.barista .name {
+    font-size: 1.25rem;
+    margin: 0 0 15px 0;
+    color: #222;
+    font-family: serif; /* На скриншоте шрифт с засечками */
+}
+
+/* Обязанности */
+.barista .duty {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Адаптивность для мобильных (опционально, но полезно) */
+@media (max-width: 768px) {
+    .barista-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .barista {
+        width: 100%;
+        max-width: 320px;
+    }
+}
